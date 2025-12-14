@@ -1,6 +1,6 @@
 #include <WiFi.h>           // If using WiFi SMS service (like Twilio)
 #include <DHT.h>
-#include <LiquidCrystal_I2C.h>
+#include <LiquidCrystal_I2C.h>  
 
 // ----- DHT Sensor -----
 #define DHTPIN 21           // GPIO for DHT11
@@ -19,8 +19,8 @@ int totalDays = 21;          // Total incubation days
 float temperature;
 
 // ----- SMS setup (example using WiFi + HTTP API like Twilio) -----
-const char* ssid = "YOUR_WIFI_SSID";
-const char* password = "YOUR_WIFI_waykaload";
+const char* ssid = "Yageen";
+const char* password = "waykaload";
 
 // Replace with your API details
 String twilioSID = "YOUR_TWILIO_SID";
